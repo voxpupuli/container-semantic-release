@@ -2,13 +2,71 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.4.0](https://github.com/voxpupuli/container-semantic-release/tree/v1.4.0) (2026-12-01)
+
+[Full Changelog](https://github.com/voxpupuli/container-semantic-release/compare/v1.3.0...v1.4.0)
+
+**Implemented enhancements:**
+
+- feat: document/test support for running semantic-release as non-root [\#138](https://github.com/voxpupuli/container-semantic-release/pull/138) ([rwaffen](https://github.com/rwaffen))
+- feat: add socat for proxy connections in air gapped environments [\#135](https://github.com/voxpupuli/container-semantic-release/pull/135) ([rwaffen](https://github.com/rwaffen))
+- feat: add semantic-release-composer plugin [\#128](https://github.com/voxpupuli/container-semantic-release/pull/128) ([rwaffen](https://github.com/rwaffen))
+- feat: use modern git cli options [\#127](https://github.com/voxpupuli/container-semantic-release/pull/127) ([rwaffen](https://github.com/rwaffen))
+- feat: use latest node and latest alpine versions [\#101](https://github.com/voxpupuli/container-semantic-release/pull/101) ([rwaffen](https://github.com/rwaffen))
+- feat: update to alpine 3.22 \(node 24.10\) [\#89](https://github.com/voxpupuli/container-semantic-release/pull/89) ([rwaffen](https://github.com/rwaffen))
+- feat: use vendor free naming [\#88](https://github.com/voxpupuli/container-semantic-release/pull/88) ([rwaffen](https://github.com/rwaffen))
+- feat: change standard-version to commit-and-tag-version [\#85](https://github.com/voxpupuli/container-semantic-release/pull/85) ([rwaffen](https://github.com/rwaffen))
+
+**Fixed bugs:**
+
+- `generateNotes` crashes with `TypeError: headerPartial is not a function` \(incompatible bundled deps\) [\#146](https://github.com/voxpupuli/container-semantic-release/issues/146)
+- fix: use conventional-changelog-angular 9 instead 8 to fix dependencies [\#147](https://github.com/voxpupuli/container-semantic-release/pull/147) ([rwaffen](https://github.com/rwaffen))
+- fix: update git safe.directory configuration and remove redundant script [\#137](https://github.com/voxpupuli/container-semantic-release/pull/137) ([rwaffen](https://github.com/rwaffen))
+- fix: restore semantic release notes generation [\#136](https://github.com/voxpupuli/container-semantic-release/pull/136) ([rwaffen](https://github.com/rwaffen))
+- fix: update entrypoint script references from docker to container [\#102](https://github.com/voxpupuli/container-semantic-release/pull/102) ([rwaffen](https://github.com/rwaffen))
+
+**Merged pull requests:**
+
+- fix\(deps\): update dependency semantic-release to v26.0.1 [\#153](https://github.com/voxpupuli/container-semantic-release/pull/153) ([renovate[bot]](https://github.com/apps/renovate))
+- fix\(deps\): update dependency semantic-release to v26 [\#152](https://github.com/voxpupuli/container-semantic-release/pull/152) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update node.js to v26 [\#151](https://github.com/voxpupuli/container-semantic-release/pull/151) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update dependency conventional-changelog-writer to v9.3.0 [\#150](https://github.com/voxpupuli/container-semantic-release/pull/150) ([renovate[bot]](https://github.com/apps/renovate))
+- fix\(deps\): update dependency conventional-changelog-conventionalcommits to v10.4.1 [\#149](https://github.com/voxpupuli/container-semantic-release/pull/149) ([renovate[bot]](https://github.com/apps/renovate))
+- fix\(deps\): update dependency conventional-changelog-conventionalcommits to v10.4.0 [\#144](https://github.com/voxpupuli/container-semantic-release/pull/144) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update dependency conventional-changelog-writer to v9.2.1 [\#143](https://github.com/voxpupuli/container-semantic-release/pull/143) ([renovate[bot]](https://github.com/apps/renovate))
+- fix\(deps\): update dependency semantic-release to v25.0.9 [\#142](https://github.com/voxpupuli/container-semantic-release/pull/142) ([renovate[bot]](https://github.com/apps/renovate))
+- fix: update npm and fix cves [\#134](https://github.com/voxpupuli/container-semantic-release/pull/134) ([rwaffen](https://github.com/rwaffen))
+- fix\(deps\): update semantic-release monorepo \(major\) [\#131](https://github.com/voxpupuli/container-semantic-release/pull/131) ([renovate[bot]](https://github.com/apps/renovate))
+- fix\(deps\): update dependency commit-and-tag-version to v13 [\#129](https://github.com/voxpupuli/container-semantic-release/pull/129) ([renovate[bot]](https://github.com/apps/renovate))
+- fix\(deps\): update dependency conventional-changelog-conventionalcommits to v10 [\#124](https://github.com/voxpupuli/container-semantic-release/pull/124) ([renovate[bot]](https://github.com/apps/renovate))
+- fix\(deps\): update dependency conventional-changelog to v8 [\#123](https://github.com/voxpupuli/container-semantic-release/pull/123) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update actions/checkout action to v7 [\#117](https://github.com/voxpupuli/container-semantic-release/pull/117) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update dependabot/fetch-metadata action to v3 [\#114](https://github.com/voxpupuli/container-semantic-release/pull/114) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update davidanson/markdownlint-cli2-action action to v23 [\#113](https://github.com/voxpupuli/container-semantic-release/pull/113) ([renovate[bot]](https://github.com/apps/renovate))
+- build\(deps-dev\): Update github\_changelog\_generator requirement from ~\> 1.17.0 to ~\> 1.18.0 [\#112](https://github.com/voxpupuli/container-semantic-release/pull/112) ([dependabot[bot]](https://github.com/apps/dependabot))
+- build\(deps-dev\): Update github\_changelog\_generator requirement from ~\> 1.16.4 to ~\> 1.17.0 [\#110](https://github.com/voxpupuli/container-semantic-release/pull/110) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): update docker/build-push-action action to v7 [\#108](https://github.com/voxpupuli/container-semantic-release/pull/108) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update actions/upload-artifact action to v7 [\#106](https://github.com/voxpupuli/container-semantic-release/pull/106) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update dependabot/fetch-metadata action to v2.5.0 [\#105](https://github.com/voxpupuli/container-semantic-release/pull/105) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update davidanson/markdownlint-cli2-action action to v22 [\#98](https://github.com/voxpupuli/container-semantic-release/pull/98) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update actions/checkout action to v6 [\#97](https://github.com/voxpupuli/container-semantic-release/pull/97) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(docs\): correct typos and formatting in README.md [\#96](https://github.com/voxpupuli/container-semantic-release/pull/96) ([rwaffen](https://github.com/rwaffen))
+- chore\(deps\): update davidanson/markdownlint-cli2-action action to v21 [\#95](https://github.com/voxpupuli/container-semantic-release/pull/95) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update node.js to v24.11.1 [\#94](https://github.com/voxpupuli/container-semantic-release/pull/94) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update node.js to v24.11.0 [\#93](https://github.com/voxpupuli/container-semantic-release/pull/93) ([renovate[bot]](https://github.com/apps/renovate))
+- chore\(deps\): update actions/upload-artifact action to v5 [\#91](https://github.com/voxpupuli/container-semantic-release/pull/91) ([renovate[bot]](https://github.com/apps/renovate))
+- fix\(deps\): update semantic-release monorepo \(major\) [\#90](https://github.com/voxpupuli/container-semantic-release/pull/90) ([renovate[bot]](https://github.com/apps/renovate))
+
 ## [v1.3.0](https://github.com/voxpupuli/container-semantic-release/tree/v1.3.0) (2025-10-01)
 
 [Full Changelog](https://github.com/voxpupuli/container-semantic-release/compare/v1.2.0...v1.3.0)
 
+**Implemented enhancements:**
+
+- feat: add standard-version and conventional-changelog as alternativ changelog generators [\#69](https://github.com/voxpupuli/container-semantic-release/pull/69) ([rwaffen](https://github.com/rwaffen))
+
 **Merged pull requests:**
 
-- fix: set content: read at every workflow [\#81](https://github.com/voxpupuli/container-semantic-release/pull/81) ([rwaffen](https://github.com/rwaffen))
 - build\(deps\): Bump library/node from 24.8.0-alpine3.21 to 24.9.0-alpine3.21 [\#79](https://github.com/voxpupuli/container-semantic-release/pull/79) ([dependabot[bot]](https://github.com/apps/dependabot))
 - fix\(deps\): update dependency semantic-release-pypi to v5 [\#78](https://github.com/voxpupuli/container-semantic-release/pull/78) ([renovate[bot]](https://github.com/apps/renovate))
 - fix\(deps\): update dependency conventional-changelog-conventionalcommits to v9 [\#77](https://github.com/voxpupuli/container-semantic-release/pull/77) ([renovate[bot]](https://github.com/apps/renovate))
@@ -16,7 +74,6 @@ All notable changes to this project will be documented in this file.
 - build\(deps\): Bump library/node from 24.6.0-alpine3.21 to 24.7.0-alpine3.21 [\#74](https://github.com/voxpupuli/container-semantic-release/pull/74) ([dependabot[bot]](https://github.com/apps/dependabot))
 - docs: Update README with usage examples for semantic-release and standard-version [\#72](https://github.com/voxpupuli/container-semantic-release/pull/72) ([rwaffen](https://github.com/rwaffen))
 - build\(deps\): Bump library/node from 24.5.0-alpine3.21 to 24.6.0-alpine3.21 [\#71](https://github.com/voxpupuli/container-semantic-release/pull/71) ([dependabot[bot]](https://github.com/apps/dependabot))
-- feat: add standard-version and conventional-changelog as alternativ changelog generators [\#69](https://github.com/voxpupuli/container-semantic-release/pull/69) ([rwaffen](https://github.com/rwaffen))
 - build\(deps\): Bump library/node from 24.4.1-alpine3.21 to 24.5.0-alpine3.21 [\#67](https://github.com/voxpupuli/container-semantic-release/pull/67) ([dependabot[bot]](https://github.com/apps/dependabot))
 - build\(deps\): Bump library/node from 24.4.0-alpine3.21 to 24.4.1-alpine3.21 [\#66](https://github.com/voxpupuli/container-semantic-release/pull/66) ([dependabot[bot]](https://github.com/apps/dependabot))
 - build\(deps\): Bump library/node from 24.3.0-alpine3.21 to 24.4.0-alpine3.21 [\#65](https://github.com/voxpupuli/container-semantic-release/pull/65) ([dependabot[bot]](https://github.com/apps/dependabot))
