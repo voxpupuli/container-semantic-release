@@ -5,6 +5,10 @@
   test_commands:
     - >-
       docker run --rm
+      ci/semantic-release:${{ github.sha }}
+      --version
+    - >-
+      docker run --rm
       -v "$PWD:/data:Z"
       --entrypoint node
       ci/semantic-release:${{ github.sha }}
